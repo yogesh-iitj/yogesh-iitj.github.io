@@ -1,0 +1,35 @@
+---
+layout: modern
+title: "Notes"
+permalink: /notes/
+noindex: true
+sitemap: false
+description: "Personal study notes."
+---
+{% comment %}
+  Unlisted page: not in the menu, the sitemap or search engines.
+  Each link opens a claude.ai page that only Yogesh's account can open;
+  anyone else who follows a link is refused by claude.ai.
+{% endcomment %}
+{% assign groups = "Maths|ML and deep learning|Papers|Coding patterns" | split: "|" %}
+{% assign notes = site.data.notes %}
+<section class="wrap sec" aria-labelledby="notes-h">
+  <h2 id="notes-h">Notes</h2>
+  <div class="sec-body">
+    <p class="lede">Private study notes. The links open only when signed in to Claude with my account.</p>
+    {% for g in groups %}
+    <h3 class="sub">{{ g }}</h3>
+    <ul class="rows">
+      {% for n in notes %}{% if n.group == g %}
+      <li>
+        <p class="when">{{ n.kind }}</p>
+        <div>
+          <h3><a href="{{ n.url }}">{{ n.title }}</a></h3>
+          <p class="org">{{ n.text }}</p>
+        </div>
+      </li>
+      {% endif %}{% endfor %}
+    </ul>
+    {% endfor %}
+  </div>
+</section>
