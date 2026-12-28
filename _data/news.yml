@@ -1,4 +1,8 @@
 # Newest first. "text" may contain HTML links.
+- date: "Dec 2026"
+  text: "My PhD thesis, <em>Where, How, and When: Query-Guided Grounding for Video Understanding</em>, received the <a href=\"https://iuprai-web.github.io/dissertation.html\">IUPRAI Doctoral Dissertation Award 2026</a> from the Indian Unit for Pattern Recognition and Artificial Intelligence (IUPRAI). (<a href=\"https://anandmishra22.github.io/files/yogesh-IUPRAI.jpeg\">photo</a>)"
+- date: "Dec 2026"
+  text: "Serving as a reviewer for CVPR 2027."
 - date: "Sep 2026"
   text: "Defended my PhD thesis, <em>Where, How, and When: Query-Guided Grounding for Video Understanding</em>, at IIT Jodhpur on 29 September. Thank you to Dr. Anand Mishra, my committee, and everyone at VL2G."
 - date: "Sep 2026"

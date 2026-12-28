@@ -33,7 +33,7 @@ education:
     school: "Indian Institute of Technology Jodhpur"
     dates: "2020 to 2026"
     details:
-      - "Thesis: <em>Where, How, and When: Query-Guided Grounding for Video Understanding</em>"
+      - "Thesis: <em>Where, How, and When: Query-Guided Grounding for Video Understanding</em>, recipient of the <a href=\"https://iuprai-web.github.io/dissertation.html\">IUPRAI Doctoral Dissertation Award 2026</a>"
       - "Adviser: <a href=\"https://anandmishra22.github.io/\">Dr. Anand Mishra</a>"
       - "Supported by a UGC NET-JRF fellowship and academic grants from Microsoft and Accenture"
   - degree: "Masters in Computer Science"
@@ -47,6 +47,7 @@ education:
     dates: "2014 to 2017"
 
 recognition:
+  - "<a href=\"https://iuprai-web.github.io/dissertation.html\">IUPRAI Doctoral Dissertation Award 2026</a>, for the thesis <em>Where, How, and When: Query-Guided Grounding for Video Understanding</em>"
   - "Outstanding Reviewer, BMVC 2024 and 2025"
   - "UGC NET-JRF in Computer Science, 2019 (All India Rank 17)"
   - "GATE in Computer Science, 2020 (Rank 605)"
@@ -83,7 +84,7 @@ tutorial: "Seq2seq models, Winter School on Responsible AI, IIT Jodhpur, Dec 202
 service:
   reviewing:
     - label: "Conferences"
-      text: "CVPR 2026; ECCV 2024, 2026; NeurIPS 2023, 2025, 2026; ICLR 2024, 2025; BMVC 2024, 2025, 2026"
+      text: "CVPR 2026, 2027; ECCV 2024, 2026; NeurIPS 2023, 2025, 2026; ICLR 2024, 2025; BMVC 2024, 2025, 2026"
     - label: "Journals"
       text: "TPAMI, TMM, TIST, TIP"
   volunteering:
